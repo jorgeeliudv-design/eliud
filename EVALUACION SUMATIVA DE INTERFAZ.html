@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EVALUACION SUMATIVA DE INTERFAZ</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Arial', sans-serif;
+      background: #114F29;
+      color: #333;
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+    }
+
+    header {
+      background-color: #628A71;
+      color: white;
+      padding: 1rem;
+      text-align: center;
+    }
+
+    nav {
+      display: flex;
+      justify-content: center;
+      background: #628A71;
+      flex-wrap: wrap;
+    }
+
+    nav button {
+      background: none;
+      border: none;
+      color: white;
+      padding: 1rem 2rem;
+      cursor: pointer;
+      font-size: 1rem;
+      transition: background 0.3s;
+    }
+
+    nav button:hover {
+      background: #004b87;
+    }
+
+    main {
+      flex: 1;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 2rem;
+    }
+
+    .content {
+      display: none;
+      max-width: 600px;
+      text-align: center;
+      background: white;
+      padding: 1.5rem;
+      border-radius: 10px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    }
+
+    .content.active {
+      display: block;
+    }
+
+    .content img {
+      max-width: 100%;
+      height: auto;
+      border-radius: 10px;
+      margin-top: 1rem;
+    }
+
+    footer {
+      text-align: center;
+      padding: 1rem;
+      background: #2A422A;
+      color: white;
+    }
+
+    /* Responsividad */
+    @media (max-width: 600px) {
+      nav button {
+        flex: 1 1 100%;
+        text-align: center;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1> EVALUACION SUMATIVA DE INTERFACES </h1>
+  </header>
+
+  <nav>
+    <button onclick="mostrarContenido('opcion1')">¿QUÉ ES?</button>
+    <button onclick="mostrarContenido('opcion2')">PRUEBAS DE USABILIDAD </button>
+    <button onclick="mostrarContenido('opcion3')">BENCHMARKING</button>
+    <button onclick="mostrarContenido('opcion4')">ANALISIS WEB</button>
+    <button onclick="mostrarContenido('opcion5')">ENCUESTAS Y CUESTIONARIOS</button>
+    <button onclick="mostrarContenido('opcion6')">REVISION DE EXPERTOS</button>
+  </nav>
+
+  <main>
+    <div id="opcion1" class="content active">
+      <h2>¿QUE ES?</h2>
+      <p> La evaluación sumativa de interfaces es un tipo de evaluación que se realiza al final del proceso de diseño o desarrollo de una interfaz (por ejemplo, una página web, aplicación o sistema interactivo), con el propósito de medir su eficacia, eficiencia y satisfacción del usuario. </p>
+      <img src="https://www.lifeder.com/wp-content/uploads/2018/04/examen-evaluacion-min.jpg" alt="que es">
+    </div>
+
+    <div id="opcion2" class="content">
+      <h2>PRUEBAS DE USABILIDAD</h2>
+      <p> Las pruebas de usabilidad consisten en observar y analizar cómo los usuarios reales interactúan con la interfaz mientras realizan tareas específicas. Durante estas pruebas, se mide qué tan fácil es para los usuarios aprender a usar el sistema, qué tan rápido completan sus objetivos, cuántos errores cometen y qué tan satisfechos se sienten con la experiencia.<BR><BR>
+
+El propósito de las pruebas de usabilidad es identificar problemas que afecten la experiencia del usuario, como botones mal ubicados, procesos confusos o información poco clara. Por ejemplo, si en una aplicación de punto de venta los empleados tardan demasiado en registrar una venta o no logran encontrar el botón de “cobrar”, significa que la interfaz debe mejorarse antes de su lanzamiento. </p>
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTsk0uC2hlysrOW_MEJcdW_d1Ehf7cHWuJa6Q&s">
+    </div>
+
+    <div id="opcion3" class="content">
+      <h2>BENCHMARKING</h2>
+      <p> El benchmarking es una técnica que se basa en comparar una interfaz con otros productos similares del mercado para descubrir buenas prácticas y áreas de mejora. Su objetivo principal es aprender de la competencia o de sistemas exitosos, analizando aspectos como el diseño visual, la estructura de navegación, la facilidad de uso, la velocidad y las funciones que ofrecen.
+<BR><BR>    
+Por ejemplo, si se está desarrollando una aplicación de pedidos de comida, se pueden analizar plataformas como Uber Eats o Didi Food para identificar qué tan fácil es buscar un platillo, cómo muestran la información o de qué forma confirman un pedido. Con base en esas observaciones, se pueden implementar mejoras en la propia interfaz. </p>
+      <img src="https://www.ceupe.com/images/easyblog_articles/3070/b2ap3_amp_Esencia-y-objetivos-del-benchmarking.jpg" alt="BENCHMARKING">
+    </div>
+
+ <div id="opcion4" class="content active">
+      <h2>ANALISIS WEB</Wbr></h2>
+      <p>El análisis web se centra en estudiar el comportamiento real de los usuarios dentro de una página o aplicación mediante herramientas digitales. A través de métricas como el número de visitas, el tiempo promedio que los usuarios permanecen, la tasa de rebote o las páginas más consultadas, se obtiene información útil sobre la efectividad del diseño y la experiencia de navegación.
+<BR><BR>
+El objetivo del análisis web es comprender cómo interactúan los usuarios con el sistema y detectar posibles problemas o puntos débiles. Por ejemplo, si se observa que muchos usuarios abandonan el carrito de compras antes de finalizar el pago, puede significar que el proceso es demasiado largo o confuso, y por lo tanto necesita simplificarse.</p>
+
+      <img src="https://nirvine.com/wp-content/uploads/2020/03/web-analytics.jpg" alt="ANALISIS">
+    </div>
+
+<div id="opcion5" class="content active">
+      <h2>ENCUESTAS Y CUESTIONARIOS</h2>
+      <p>Las encuestas y cuestionarios permiten obtener la opinión directa de los usuarios sobre su experiencia con la interfaz. Suelen aplicarse después de que los usuarios han probado el sistema y sirven para evaluar aspectos subjetivos como la satisfacción, la facilidad de uso, la claridad de la información, el diseño visual o la confianza en el sistema.
+<BR><BR>
+Una herramienta muy utilizada es la Escala de Usabilidad del Sistema (SUS), la cual consiste en una serie de afirmaciones que los usuarios deben calificar, como “El sistema fue fácil de usar” o “Me gustaría usar este sistema con frecuencia”. Los resultados ayudan a obtener una medida cuantitativa del nivel de usabilidad percibida.</p>
+
+      <img src="https://cdn.diferenciador.com/imagenes/cuestionario-y-encuesta-og.jpg" alt="ENCUESTAS">
+    </div>
+
+<div id="opcion6" class="content active">
+      <h2>REVISION DE EXPERTOS</h2>
+      <p> La revisión de expertos, también conocida como evaluación heurística, se realiza cuando uno o varios especialistas en usabilidad o diseño analizan la interfaz siguiendo principios establecidos, como las heurísticas de Jakob Nielsen. En este tipo de evaluación no se involucra a los usuarios finales, sino que se aprovecha la experiencia del evaluador para detectar errores o áreas de mejora.
+<BR><BR>
+Los expertos revisan elementos como la consistencia del diseño, la visibilidad de los elementos importantes, la claridad de los mensajes de error, la retroalimentación del sistema y la facilidad de navegación. Por ejemplo, un experto podría detectar que el contraste de colores no es adecuado, que los botones importantes están mal ubicados o que los menús son confusos. </p>
+
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQbyNCEfT-LoJfHavV-xi2-bv-tQUbCD-U5lg&s" alt="REVISION">
+    </div>
+
+
+  </main>
+
+  <footer>
+    <p>Vazquez Figueroa Jorge Eliud UPVM 301</p>
+  </footer>
+
+  <script>
+    function mostrarContenido(id) {
+      const contenidos = document.querySelectorAll('.content');
+      contenidos.forEach(c => c.classList.remove('active'));
+      document.getElementById(id).classList.add('active');
+    }
+  </script>
+
+</body>
+</html>
